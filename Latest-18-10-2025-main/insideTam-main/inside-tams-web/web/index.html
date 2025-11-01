@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside Tams</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Inside Tams</h1>
+        <nav class="bottomNavBAR">
+            <div class="courses-links">
+                <a href="#" data-doc-key="member-two">Member Name 2</a>
+                <!-- Other links can be added here -->
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div id="slider" class="slider">
+            <!-- Slider content goes here -->
+        </div>
+        <div id="storiesGrid" class="stories-grid">
+            <!-- Stories content goes here -->
+            <button id="prevBtn">Previous</button>
+            <button id="nextBtn">Next</button>
+        </div>
+    </main>
+
+    <div id="searchOverlay" class="search-overlay">
+        <button id="closeSearchBtn">Close</button>
+        <input type="text" id="searchInput" placeholder="Search...">
+    </div>
+
+    <div id="subjectDropdown" class="subject-dropdown"></div>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span id="exitPopup" class="exit-button">&times;</span>
+            <div id="popupBody"></div>
+        </div>
+    </div>
+
+    <script src="function/index.js"></script>
+    <script src="function/popup.js"></script>
+</body>
+</html>
